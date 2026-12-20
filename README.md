@@ -41,6 +41,8 @@ providers that (a) sell real KVM virtualization, (b) have a stable track record,
 
 - [CheapVPS Guide](https://vps.itsearcher.com/) — independent reviews and side-by-side
   comparisons of every provider listed above.
+- [VPS录 (vpslu.com)](https://vpslu.com) — Chinese-language buying guides for budget and
+  annual VPS plans, covering renewal pricing, refund terms, and IP replacement limits.
 
 ## How to contribute
 
